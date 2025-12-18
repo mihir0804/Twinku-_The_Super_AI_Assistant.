@@ -1,0 +1,16 @@
+customtkinter
+Pillow
+google-generativeai
+SpeechRecognition
+pyttsx3
+python-dotenv
+screen_brightness_control
+pyautogui
+pywhatkit
+pyaudio
+requests
+pygame
+pandas
+openpyxl
+matplotlib
+pywebview
